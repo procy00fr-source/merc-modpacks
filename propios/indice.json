@@ -3,6 +3,29 @@
  "modpacks": [],
  "mods": [
   {
+   "id": "merctrivia",
+   "titulo": "MercTrivia",
+   "descripcion": "Show de trivia con pantalla gigante animada, atriles con pulsador y tarjeta del presentador.",
+   "icono": null,
+   "versiones": [
+    {
+     "version": "1.9.0",
+     "minecraft": [
+      "1.21.1"
+     ],
+     "cargadores": [
+      "neoforge"
+     ],
+     "archivo": "MercTrivia-1.9.0-neoforge-1.21.1.jar",
+     "url": "https://github.com/procy00fr-source/merc-modpacks/releases/download/mods-propios/87ebbf38962be2de222f106b530ee745e10ea649.jar",
+     "sha1": "87ebbf38962be2de222f106b530ee745e10ea649",
+     "tamano": 5781961,
+     "fecha": "2026-12-02T23:02:02.680Z",
+     "nota": null
+    }
+   ]
+  },
+  {
    "id": "cellphone",
    "titulo": "Cellphone",
    "descripcion": "Un celular para todos los jugadores (clic derecho con el celular en la mano): WhatUp, Instagrom, Twattha, TikTak, YuTub, Gugol, Doscord, Picante, cámara con selfies, fundas, llamadas y notas de voz con Simple Voice Chat y mucho más.",
