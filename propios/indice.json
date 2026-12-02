@@ -3,6 +3,29 @@
  "modpacks": [],
  "mods": [
   {
+   "id": "minecraft-bingo",
+   "titulo": "Minecraft Bingo",
+   "descripcion": "Bingo competitivo: la primera persona en conseguir un ítem se queda la casilla.",
+   "icono": null,
+   "versiones": [
+    {
+     "version": "1.0.0",
+     "minecraft": [
+      "1.21.1"
+     ],
+     "cargadores": [
+      "neoforge"
+     ],
+     "archivo": "bingo-1.0.0.jar",
+     "url": "https://github.com/procy00fr-source/merc-modpacks/releases/download/mods-propios/eb115c89ae7df0b1fc2e49ce2ef5941d117a04ea.jar",
+     "sha1": "eb115c89ae7df0b1fc2e49ce2ef5941d117a04ea",
+     "tamano": 50349,
+     "fecha": "2026-12-02T23:02:53.683Z",
+     "nota": null
+    }
+   ]
+  },
+  {
    "id": "merctrivia",
    "titulo": "MercTrivia",
    "descripcion": "Show de trivia con pantalla gigante animada, atriles con pulsador y tarjeta del presentador.",
