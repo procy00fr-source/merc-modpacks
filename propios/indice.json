@@ -1,0 +1,29 @@
+{
+ "formato": 1,
+ "modpacks": [],
+ "mods": [
+  {
+   "id": "cellphone",
+   "titulo": "Cellphone",
+   "descripcion": "Un celular para todos los jugadores (clic derecho con el celular en la mano): WhatUp, Instagrom, Twattha, TikTak, YuTub, Gugol, Doscord, Picante, cámara con selfies, fundas, llamadas y notas de voz con Simple Voice Chat y mucho más.",
+   "icono": null,
+   "versiones": [
+    {
+     "version": "2.5.0",
+     "minecraft": [
+      "1.21.1"
+     ],
+     "cargadores": [
+      "neoforge"
+     ],
+     "archivo": "Cellphone-neoforge-1.21.1.jar",
+     "url": "https://github.com/procy00fr-source/merc-modpacks/releases/download/mods-propios/2a1c3981acacb24d2d31d46a29615a3df8bc4a69.jar",
+     "sha1": "2a1c3981acacb24d2d31d46a29615a3df8bc4a69",
+     "tamano": 2278131,
+     "fecha": "2026-12-02T23:00:16.235Z",
+     "nota": null
+    }
+   ]
+  }
+ ]
+}
